@@ -1,0 +1,7 @@
+{
+  "frameworkSettings": {
+    "nextjs": {
+      "outputDirectory": ".build/next"
+    }
+  }
+}
