@@ -19,7 +19,7 @@ import {
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 const LOCALE_MESSAGES_JSON = /[\\/]src[\\/]i18n[\\/]messages[\\/][^\\/]+\.json$/;
-const distDir = process.env.NEXT_DIST_DIR || ".build/next";
+const distDir = process.env.VERCEL ? ".next" : (process.env.NEXT_DIST_DIR || ".build/next");
 const projectRoot = dirname(fileURLToPath(import.meta.url));
 const scriptSrc =
   process.env.NODE_ENV === "development"
