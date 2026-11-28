@@ -33,7 +33,7 @@ export { shouldBuildStandalone } from "./backendOnlyPages.mjs";
  */
 
 const projectRoot = process.cwd();
-const distDir = path.resolve(process.env.NEXT_DIST_DIR || ".build/next");
+const distDir = path.resolve(process.env.VERCEL ? ".next" : (process.env.NEXT_DIST_DIR || ".next"));
 const backupRoot = path.join(os.tmpdir(), `omniroute-build-isolated-${process.pid}-${Date.now()}`);
 
 export function getTransientBuildPaths(rootDir = projectRoot, env = process.env) {
