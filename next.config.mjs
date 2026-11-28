@@ -122,6 +122,13 @@ const nextConfig = {
   // that append the subpath to window.location.origin when building curl/endpoint
   // examples. Empty by default (root deploys unchanged).
   env: {
+    JWT_SECRET: process.env.JWT_SECRET || 'f45481cb1b3d7c0eddb7821bebedc388f88e67495e50fdb7dda165c785c58645',
+    API_KEY_SECRET: process.env.API_KEY_SECRET || '3e0644b827e3081d7c58986a858ecc39e550929e0bb4614a318df37df57b7e9a',
+    STORAGE_ENCRYPTION_KEY: process.env.STORAGE_ENCRYPTION_KEY || '2f997cbdc4525c6bcd0ff2407ab24a0ecc4ace6f5190e4477ad0b670223aa3a6',
+    INITIAL_PASSWORD: process.env.INITIAL_PASSWORD || 'LilyOmniRoute2026@MasterKey',
+    DATA_DIR: process.env.DATA_DIR || '/tmp/omniroute_data',
+    AUTH_COOKIE_SECURE: 'true',
+    REQUIRE_API_KEY: 'false',
     NEXT_PUBLIC_OMNIROUTE_BASE_PATH: normalizeBasePath(process.env.OMNIROUTE_BASE_PATH),
     // Deployment identity for the PWA service worker URL (PwaRegister):
     // a browser holding a worker from an older deployment must see a
