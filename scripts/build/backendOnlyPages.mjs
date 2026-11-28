@@ -106,6 +106,7 @@ export function isContributorBuild(env = process.env) {
 
 /** True when standalone output should be packaged (default true; skipped for contributor or fast build). */
 export function shouldBuildStandalone(env = process.env) {
+  if (env.VERCEL) return false;
   return !isContributorBuild(env) && env.OMNIROUTE_SKIP_STANDALONE !== "1";
 }
 
